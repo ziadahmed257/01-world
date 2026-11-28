@@ -1,0 +1,1 @@
+{"dependencies":{"cors":"^2.8.5","express":"^4.19.2"},"description":"01 World backend - Express API with JSON file storage (trial, no paid DB)","engines":{"node":">=18"},"main":"server.js","name":"01-world-server","private":true,"scripts":{"dev":"node server.js","start":"node server.js"},"version":"1.0.0"}
